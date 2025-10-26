@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 7 Revision - Answer Key</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9; /* Light lavender background */
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        header {
+            background-color: #6a1b9a; /* Deep Purple */
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .section {
+            padding: 25px 30px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #6a1b9a; /* Deep Purple */
+            border-bottom: 2px solid #c2185b; /* Magenta */
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        .question-block {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .question-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        /* === Q6 (Multiple Choice) Styles === */
+        .options-list {
+            list-style-type: lower-alpha; /* a, b, c, d */
+            padding-left: 30px;
+            margin: 10px 0;
+        }
+        .options-list li {
+            padding: 8px;
+            margin: 4px 0;
+            border-radius: 5px;
+            border: 1px solid transparent;
+            transition: all 0.2s ease-in-out;
+        }
+        .options-list.revealed .correct-option {
+            background-color: #fffde7; /* Light Yellow */
+            border-color: #f9a825; /* Gold */
+            font-weight: bold;
+        }
+
+        /* === Q4, 7, 8 (Sentence Transform) Styles === */
+        .answer {
+            display: none; /* Hidden by default */
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #fffde7; /* Light Yellow */
+            border: 1px solid #f9a825; /* Gold */
+            border-radius: 5px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .original-sentence, .dialogue-box, .article-box {
+            font-size: 1.05em;
+            font-style: italic;
+            color: #555;
+            background-color: #f0f0f0;
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        .article-box {
+            font-style: normal;
+        }
+        .dialogue-box b {
+            color: #333;
+            font-style: normal;
+        }
+        
+        /* === Q1, 2, 3, 5 (One-by-one) Styles === */
+        .question-line {
+            font-size: 1.05em;
+            line-height: 1.7; 
+            margin-bottom: 14px;
+        }
+        .question-line.paragraph-context {
+            font-size: 1.05em;
+            line-height: 2.3; /* Specific for Q5 paragraph */
+            margin-bottom: 0; 
+        }
+        .gap {
+            font-weight: bold;
+            color: #555;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            padding: 0 10px;
+        }
+        .inline-answer {
+            display: none;
+            font-weight: bold;
+            color: #e65100; /* Dark Orange */
+            background-color: #fffde7; /* Light Yellow */
+            padding: 3px 6px;
+            border-radius: 4px;
+            margin-left: 5px;
+            border: 1px solid #f9a825; /* Gold */
+        }
+        .word-bank {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #eee;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            line-height: 1.6;
+            font-size: 0.95em;
+            border: 1px solid #ddd;
+        }
+        
+        /* === Button Styles === */
+        button {
+            background-color: #c2185b; /* Magenta */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #880e4f; /* Darker Magenta */
+        }
+        button.inline-btn {
+            padding: 4px 10px;
+            font-size: 0.8em;
+            margin-left: 5px;
+            margin-right: 2px;
+            font-weight: normal;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>UNIT 7 REVISION 1 - Answer Key</h1>
+        </header>
+
+        <div class="section">
+            <h2>Vocabulary (Questions 1 & 2)</h2>
+            
+            <div class="question-block">
+                <div class="question-title">1. Read the definitions and match them to the words.</div>
+                
+                <div class="word-bank" style="font-family: Arial, sans-serif; font-size: 1em; line-height: 1.8; float: right; width: 25%; margin-left: 15px;">
+                    a) witness<br>
+                    b) shock<br>
+                    c) portrait<br>
+                    d) anger<br>
+                    e) oral<br>
+                    f) permanent<br>
+                    g) canvas<br>
+                    h) animation
+                </div>
+
+                <div style="width: 70%;">
+                    <div class="question-line">1. a bad feeling that comes from being upset... <button class="inline-btn" onclick="revealInline('q1_1', this)">Show</button> <span id="q1_1" class="inline-answer">d) anger</span></div>
+                    <div class="question-line">2. someone who sees something that happens <button class="inline-btn" onclick="revealInline('q1_2', this)">Show</button> <span id="q1_2" class="inline-answer">a) witness</span></div>
+                    <div class="question-line">3. drawings that have been processed to look... <button class="inline-btn" onclick="revealInline('q1_3', this)">Show</button> <span id="q1_3" class="inline-answer">h) animation</span></div>
+                    <div class="question-line">4. a feeling of great surprise or fear... <button class="inline-btn" onclick="revealInline('q1_4', this)">Show</button> <span id="q1_4" class="inline-answer">b) shock</span></div>
+                    <div class="question-line">5. something that lasts forever <button class="inline-btn" onclick="revealInline('q1_5', this)">Show</button> <span id="q1_5" class="inline-answer">f) permanent</span></div>
+                    <div class="question-line">6. a photograph or painting of a person <button class="inline-btn" onclick="revealInline('q1_6', this)">Show</button> <span id="q1_6" class="inline-answer">c) portrait</span></div>
+                    <div class="question-line">7. spoken, rather than written <button class="inline-btn" onclick="revealInline('q1_7', this)">Show</button> <span id="q1_7" class="inline-answer">e) oral</span></div>
+                    <div class="question-line">8. a strong cloth that is often used for paintings <button class="inline-btn" onclick="revealInline('q1_8', this)">Show</button> <span id="q1_8" class="inline-answer">g) canvas</span></div>
+                </div>
+                <div style="clear: both;"></div> </div>
+
+            <div class="question-block">
+                <div class="question-title">2. Replace the words in parentheses...</div>
+                <div class="word-bank">
+                    abstract | certain | images | masterpiece | methods | portray
+                </div>
+                <div class="question-line">1. The artists use different methods to (show) people's lives. <button class="inline-btn" onclick="revealInline('q2_1', this)">Show</button> <span id="q2_1" class="inline-answer">portray</span></div>
+                <div class="question-line">2. These (pictures) are stunning. <button class="inline-btn" onclick="revealInline('q2_2', this)">Show</button> <span id="q2_2" class="inline-answer">images</span></div>
+                <div class="question-line">3. The artist wanted people to feel (particular) emotions. <button class="inline-btn" onclick="revealInline('q2_3', this)">Show</button> <span id="q2_3" class="inline-answer">certain</span></div>
+                <div class="question-line">4. The painting is really (difficult to interpret). <button class="inline-btn" onclick="revealInline('q2_4', this)">Show</button> <span id="q2_4" class="inline-answer">abstract</span></div>
+                <div class="question-line">5. In my opinion, this painting is Monet's (most important piece of work). <button class="inline-btn" onclick="revealInline('q2_5', this)">Show</button> <span id="q2_5" class="inline-answer">masterpiece</span></div>
+                <div class="question-line">6. There are different (ways) to achieve the same effect. <button class="inline-btn" onclick="revealInline('q2_6', this)">Show</button> <span id="q2_6" class="inline-answer">methods</span></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Grammar - Past Passive & Reported Speech (3-5)</h2>
+            
+            <div class="question-block">
+                <div class="question-title">3. Complete the sentences... in the past passive.</div>
+                <div class="question-line">1. Two works of art <span class="gap">________</span> (steal) from the gallery last night. <button class="inline-btn" onclick="revealInline('q3_1', this)">Show</button> <span id="q3_1" class="inline-answer">were stolen</span></div>
+                <div class="question-line">2. Van Gogh's painting "The Starry Night" <span class="gap">________</span> (paint) while he was in the hospital. <button class="inline-btn" onclick="revealInline('q3_2', this)">Show</button> <span id="q3_2" class="inline-answer">was painted</span></div>
+                <div class="question-line">3. One of Picasso's drawings <span class="gap">________</span> (sell) for more than $100 million. <button class="inline-btn" onclick="revealInline('q3_3', this)">Show</button> <span id="q3_3" class="inline-answer">was sold</span></div>
+                <div class="question-line">4. Gaudi <span class="gap">________</span> (fascinate) by the natural world. <button class="inline-btn" onclick="revealInline('q3_4', this)">Show</button> <span id="q3_4" class="inline-answer">was fascinated</span></div>
+                <div class="question-line">5. In Austria, a special coin <span class="gap">________</span> (make) to mark the 150th anniversary of Klimt's birth. <button class="inline-btn" onclick="revealInline('q3_5', this)">Show</button> <span id="q3_5" class="inline-answer">was made</span></div>
+                <div class="question-line">6. More than 1,500 paintings <span class="gap">________</span> (create) by Dali during his lifetime. <button class="inline-btn" onclick="revealInline('q3_6', this)">Show</button> <span id="q3_6" class="inline-answer">were created</span></div>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">4. Rewrite these sentences using the past passive.</div>
+                
+                <div class="original-sentence">1. The Egyptians used paint to protect their ships.</div>
+                <button onclick="toggleAnswer('q4_1', this)">Show Answer</button>
+                <div class="answer" id="q4_1">Paint <b>was used</b> by the Egyptians to protect their ships.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">2. The artist tested many different techniques.</div>
+                <button onclick="toggleAnswer('q4_2', this)">Show Answer</button>
+                <div class="answer" id="q4_2">Many different techniques <b>were tested</b> by the artist.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">3. Archaeologists found ancient paintings on cave walls in France.</div>
+                <button onclick="toggleAnswer('q4_3', this)">Show Answer</button>
+                <div class="answer" id="q4_3">Ancient paintings <b>were found</b> on cave walls in France by archaeologists.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">4. An art dealer discovered the lost portrait.</div>
+                <button onclick="toggleAnswer('q4_4', this)">Show Answer</button>
+                <div class="answer" id="q4_4">The lost portrait <b>was discovered</b> by an art dealer.</div>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">5. Read the dialogue. Then complete the paragraph below.</div>
+                
+                <div class="dialogue-box">
+                    <b>Maria:</b> I want to go to the art exhibition.<br>
+                    <b>Mom:</b> OK. Where is it?<br>
+                    <b>Maria:</b> It's in the Museum of Fine Art.<br>
+                    <b>Mom:</b> When is it happening?<br>
+                    <b>Maria:</b> It opens on Friday and it runs for three months.<br>
+                    <b>Mom:</b> And how much is a ticket?<br>
+                    <b>Maria:</b> It costs $14 for an adult and $8 for a child.<br>
+                    <b>Mom:</b> OK. Let's book tickets for this Saturday.
+                </div>
+
+                <p class="question-line paragraph-context">
+                    Maria said that she (1) <span class="gap">________</span> <button class="inline-btn" onclick="revealInline('q5_1', this)">Show</button> <span id="q5_1" class="inline-answer">wanted</span>
+                    to go to the art exhibition. Her mom asked where it (2) <span class="gap">________</span>. <button class="inline-btn" onclick="revealInline('q5_2', this)">Show</button> <span id="q5_2" class="inline-answer">was</span>
+                    Maria told her that it (3) <span class="gap">________</span> <button class="inline-btn" onclick="revealInline('q5_3', this)">Show</button> <span id="q5_3" class="inline-answer">was</span>
+                    in the Museum of Fine Art. Her mom asked her when it was happening.
+                    Maria replied that it (4) <span class="gap">________</span> <button class="inline-btn" onclick="revealInline('q5_4', this)">Show</button> <span id="q5_4" class="inline-answer">opened</span>
+                    on Friday and that it (5) <span class="gap">________</span> <button class="inline-btn" onclick="revealInline('q5_5', this)">Show</button> <span id="q5_5" class="inline-answer">ran</span>
+                    for three months. Her mom then asked how much the tickets cost. Maria replied
+                    that it (6) <span class="gap">________</span> <button class="inline-btn" onclick="revealInline('q5_6', this)">Show</button> <span id="q5_6" class="inline-answer">cost</span>
+                    $14 for an adult ticket and $8 for a child.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Reading (Question 6)</h2>
+            <div class="question-block">
+                <div class="question-title">6. Read the article. Then check the correct answers below.</div>
+                
+                <div class="article-box">
+                    <b>How much would you pay for a work of art?</b><br>
+                    In February 2015, a painting called "Nafea Faa Ipoipo" by the French artist Paul Gauguin was sold for a record-breaking sum of almost $300 million. This was the most expensive price tag that a work of art had ever seen. The painting shows two girls from Tahiti, an island in the Pacific Ocean, sitting in the sun. The masterpiece was painted in 1892 and had been on display in a Swiss museum for about fifty years until the owner decided to sell it. Nobody knows for certain who bought the painting, but it's rumored to have been a buyer from the Middle East.
+                </div>
+
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-title" style="font-weight: normal; margin-bottom: 5px;">1. "Nafea Faa Ipoipo" was painted in...</div>
+                    <ol class="options-list" id="q6_1_list">
+                        <li>2015.</li>
+                        <li class="correct-option">1892.</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q6_1_list', this)">Show Answer</button>
+                </div>
+    
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-title" style="font-weight: normal; margin-bottom: 5px;">2. The artwork sold for more than...</div>
+                    <ol class="options-list" id="q6_2_list">
+                        <li class="correct-option">any other painting.</li>
+                        <li>$300 million.</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q6_2_list', this)">Show Answer</button>
+                </div>
+    
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-title" style="font-weight: normal; margin-bottom: 5px;">3. The painting had been...</div>
+                    <ol class="options-list" id="q6_3_list">
+                        <li>in Tahiti since 1892.</li>
+                        <li class="correct-option">in Switzerland for about fifty years.</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q6_3_list', this)">Show Answer</button>
+                </div>
+    
+                <div class="question-block" style="background-color: #fff; border: none; padding: 0;">
+                    <div class="question-title" style="font-weight: normal; margin-bottom: 5px;">4. A buyer from the Middle East...</div>
+                    <ol class="options-list" id="q6_4_list">
+                        <li>definitely bought the painting.</li>
+                        <li class="correct-option">might have bought the painting.</li>
+                    </ol>
+                    <button onclick="toggleHighlight('q6_4_list', this)">Show Answer</button>
+                </div>
+            </div>
+        </div>
+
+        <div classs="section">
+            <h2>Grammar - Direct & Reported Speech (7-8)</h2>
+            
+            <div class="question-block">
+                <div class="question-title">7. Change these sentences to reported speech.</div>
+                
+                <div class="original-sentence">1. "Frida Kahlo is my favorite artist," said Nathan.</div>
+                <button onclick="toggleAnswer('q7_1', this)">Show Answer</button>
+                <div class="answer" id="q7_1">Nathan said that Frida Kahlo <b>was</b> his favorite artist.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">2. "Are they going to the exhibition?" asked Dad.</div>
+                <button onclick="toggleAnswer('q7_2', this)">Show Answer</button>
+                <div class="answer" id="q7_2">Dad asked <b>if/whether they were going</b> to the exhibition.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">3. "What materials did you use?" asked my teacher.</div>
+                <button onclick="toggleAnswer('q7_3', this)">Show Answer</button>
+                <div class="answer" id="q7_3">My teacher asked <b>what materials I/we had used</b>.</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">4. "My brother is studying the modern art," said Simon.</div>
+                <button onclick="toggleAnswer('q7_4', this)">Show Answer</button>
+                <div class="answer" id="q7_4">Simon said that <b>his brother was studying</b> the modern art.</div>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">8. Now change these sentences to direct speech.</div>
+                
+                <div class="original-sentence">1. Grandpa told me that he didn't have a TV when he was young.</div>
+                <button onclick="toggleAnswer('q8_1', this)">Show Answer</button>
+                <div class="answer" id="q8_1">Grandpa told me, "I <b>didn't have</b> a TV when I <b>was</b> young."</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">2. Anna said she didn't want to go to the museum.</div>
+                <button onclick="toggleAnswer('q8_2', this)">Show Answer</button>
+                <div class="answer" id="q8_2">Anna said, "I <b>don't want</b> to go to the museum."</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">3. Daniel said he couldn't paint very well.</div>
+                <button onclick="toggleAnswer('q8_3', this)">Show Answer</button>
+                <div class="answer" id="q8_3">Daniel said, "I <b>can't</b> paint very well."</div>
+
+                <div class="original-sentence" style="margin-top: 20px;">4. The artists announced that the exhibition would run for six months.</div>
+                <button onclick="toggleAnswer('q8_4', this)">Show Answer</button>
+                <div class="answer" id="q8_4">The artists announced, "The exhibition <b>will run</b> for six months."</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // === For Q6 (Multiple Choice) ===
+        function toggleHighlight(listId, buttonElement) {
+            var list = document.getElementById(listId);
+            var isRevealed = list.classList.toggle('revealed');
+            
+            if (isRevealed) {
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For Q4, 7, 8 (Subjective/Block) ===
+        function toggleAnswer(answerId, buttonElement) {
+            var answerElement = document.getElementById(answerId);
+            var currentDisplay = window.getComputedStyle(answerElement).display;
+
+            if (currentDisplay === 'none') {
+                answerElement.style.display = 'block';
+                buttonElement.textContent = 'Hide Answer';
+            } else {
+                answerElement.style.display = 'none';
+                buttonElement.textContent = 'Show Answer';
+            }
+        }
+
+        // === For Q1, 2, 3, 5 (One-by-one) ===
+        function revealInline(spanId, buttonElement) {
+            var answerSpan = document.getElementById(spanId);
+            answerSpan.style.display = 'inline'; // Show the answer
+            buttonElement.style.display = 'none'; // Hide the button
+        }
+    </script>
+
+</body>
+</html>
